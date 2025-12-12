@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Biblioteca Oculta</title>
+    <!-- Right: Carro + Factura -->
+    <footer class="text-center py-3 bg-light">
+  <small>© 2025 La Biblioteca Oculta — Todos los derechos reservados</small>
+</footer>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Script que maneja los productos del carrito -->
+<script src="../static/js/carrito.js"></script>
+
+<!-- Script que MUESTRA el carrito dentro de esta página -->
+<script>
+  // ===========================================
+  // MOSTRAR CARRITO EN carrito.html
+  // ===========================================
+
+  let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+  const cartList = document.getElementById("cartList");
+  const cartTotal = document.getElementById("cartTotal");
+  const cartEmpty = document.getElementById("cartEmpty");
+  const invoiceItems = document.getElementById("invoiceItems");
+
+  function mostrarCarrito() {
+    cartList.innerHTML = "";
+    let total = 0;
+    let resumen = "";
+
+    if (carrito.length === 0) {
+      cartEmpty.style.display = "block";
+      cartTotal.textContent = "0";
+      invoiceItems.value = "";
+      return;
+    }
+
+    cartEmpty.style.display = "none";
+
+    carrito.forEach((item, index) => {
+      const li = document.createElement("li");
+      li.className = "list-group-item d-flex justify-content-between align-items-center";
+
+      li.innerHTML = `
+        ${item.name}  
+        <span>${item.cantidad} x ${item.price} COP</span>
+        <button class="btn btn-sm btn-danger" onclick="eliminar(${index})">X</button>
+      `;
+
+      cartList.appendChild(li);
+
+      total += item.price * item.cantidad;
+      resumen += `${item.cantidad} x ${item.name} - ${item.price} COP\n`;
+    });
+
+    cartTotal.textContent = total;
+    invoiceItems.value = resumen;
+
+    // Datos adicionales factura
+    document.getElementById("invoiceSubtotal").textContent = total;
+    const iva = total * 0.19;
+    document.getElementById("invoiceTax").textContent = Math.round(iva);
+    document.getElementById("invoiceTotal").textContent = Math.round(total + iva);
+  }
+
+  // Eliminar item
+  function eliminar(i) {
+    carrito.splice(i, 1);
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+    mostrarCarrito();
+  }
+
+  // Vaciar carrito
+  document.getElementById("clearCart").addEventListener("click", () => {
+    carrito = [];
+    localStorage.setItem("carrito", JSON.stringify([]));
+    mostrarCarrito();
+  });
+
+  mostrarCarrito();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Biblioteca Oculta</title>
+    <link rel="stylesheet" href="./static/css/style.css">
+</head>
+<header style="background-color: #8b4513; color:white; padding: 20px;" text-aling center;>
+<body>
+    
+<!-- contenedor principal -->
+    <div id="contenedor">
+        <center>
+    <!-- Encabezado -->
+    <div>
+    <div class="logo">📚 LA BIBLIOTECA OCULTA</div>
+    <input type="text" placeholder="Buscar libros...">
+    <div class="user-actions">
+    </div>
+    </div>
+    <!-- Menú de navegación -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-brown">
+  <div class="container">
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="./templates/categorias.html">Categorías</a></li>
+        <li class="nav-item"><a class="nav-link" href="./templates/fingreso.html">Mi Cuenta</a></li>
+        <li class="nav-item"><a class="nav-link" href=""></a></li>
+        <button class="btn btn-outline-light position-relative" id="cartBtn">
+            🛒 Carrito <span class="badge bg-danger" id="cartCount">0</span>
+        <li class="nav-item">
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    
+    <!-- contenido pagina principal -->
+    <!-- Tabla comparativa -->
+      <div class="card mb-3">
+        <div class="card-body">
+          <h3>TABLA DE DATOS</h3>
+          <div class="table-responsive">
+            <table class="table table-striped">
+              <thead class="table-dark">
+                <tr>
+                  <th>Género</th>
+                  <th>Número de Libros</th>
+                  <th>Más Vendido</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Fantasía</td><td>120</td><td>El Nombre Del Viento</td></tr>
+                <tr><td>Ciencia Ficción</td><td>85</td><td>Fundación</td></tr>
+                <tr><td>Romance</td><td>60</td><td>Orgullo y Precio</td></tr>
+                <tr><td>Distopía</td><td>45</td><td>1984</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    <!-- Imagen de portada -->
+    <section class="portada">
+    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Portada de libros">
+    <button>Ver libros
+    
+
+    </button>
+    </section>
+    
+    </ul>
+    </section>
+    <!-- Libros -->
+     <section class="col-lg-7">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h2 class="card-title">Más vendidos</h2>
+          <div class="row row-cols-1 row-cols-md-2 g-3" id="productsGrid">
+            <!-- Product cards -->
+            <div class="col">
+              <div class="card h-100">
+                <a href="https://www.librerianacional.com/harry-potter-1-y-la-piedra-filosofal-392813/p?srsltid=AfmBOoqoDjO9kB-1crHeBR009H7MXQcsfaATqgjtfVb-c-mcm0Gl_yhZ" target="_blank">
+  <img src="https://www.abacus.coop/dw/image/v2/BDLM_PRD/on/demandware.static/-/Sites-AbacusMaster/default/dwcf9b83e4/images/large/876692.12.jpg?sw=740" alt="Harry Potter y la piedra filosofal" width="200">
+</a>
+                <div class="card-body">
+                  <h5 class="card-title">Harry Potter y la piedra filosofal</h5>
+                  <p class="card-text">J.K. Rowling</p>
+                  <p class="fw-bold">$ 59.000</p>
+                  <button class="btn btn-primary add-to-cart" data-name="Harry Potter y la piedra filosofal" data-price="59000">Añadir</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <a href="https://www.librerianacional.com/el-alquimista-406623/p" target="_blank">
+  <img src="https://gw.alicdn.com/imgextra/i3/2598292358/O1CN01snNby91TI0hPPTW4g_!!2598292358.png_540x540.jpg" alt="El Alquimista" width="200">
+  </a>
+                <div class="card-body">
+                  <h5 class="card-title">El Alquimista</h5>
+                  <p class="card-text">Paulo Coelho</p>
+                  <p class="fw-bold">$ 49.000</p>
+                  <button class="btn btn-primary add-to-cart" data-name="El Alquimista" data-price="49000">Añadir</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body">
+                <a href="https://www.librerianacional.com/el-principito-tapa-dura-blanca/p" target="_blank">
+  <img src="https://librosmedellin.com/wp-content/uploads/2024/12/El-principito-Antonie-De-Saint-Exupery._1.webp" alt="El El-Principito-" width="200">
+  </a>
+                  <h5 class="card-title">El Principito</h5>
+                  <p class="card-text">Antoine de Saint-Exupéry</p>
+                  <p class="fw-bold">$ 39.000</p>
+                  <button class="btn btn-primary add-to-cart" data-name="El Principito" data-price="39000">Añadir</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <a href="https://www.librerianacional.com/guia-para-meditadores/p" target="_blank">
+  <img src="https://cdnx.jumpseller.com/libreria-lolita1/image/66094109/resize/719/719?1754077104" alt="El El-Principito-" width="200">
+  </a>
+                <div class="card-body">
+                  <h5 class="card-title">Guia Para Meditadores</h5>
+                  <p class="card-text">Cortland Dahl</p>
+                  <p class="fw-bold">$ 138.000</p>
+                  <button class="btn btn-primary add-to-cart" data-name="El Principito" data-price="138000">Añadir</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      
+    
+    <!-- video -->
+    <div>
+        <h2>Relatos y Reflexiones</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/kDHhKqqlqsc?si=Gehr10yxkDtkn11Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    
+
+    <!-- Opiniones -->
+    <section class="opiniones">
+    <h2>Opiniones de clientes</h2>
+    <p>“Excelente servicio y gran variedad de libros.” — Ana G.</p>
+    <p>“Me encantó la sección de fantasía.” — Carlos P.</p>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+    <p>© 2025 La Biblioteca Oculta | Todos los derechos reservados</p>
+    </footer>
+        </center>
+    </div>
+</body>
+</html>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Biblioteca Oculta</title>
+    <!-- Right: Carro + Factura -->
+    <aside class="col-lg-5">
+      <div class="card mb-3">
+        <div class="card-header"><strong>Carro de compras</strong></div>
+        <div class="card-body">
+          <div id="cartEmpty" class="text-muted">El carro está vacío.</div>
+          <ul class="list-group mb-3" id="cartList"></ul>
+          <div class="d-flex justify-content-between align-items-center">
+            <div><strong>Total:</strong> <span id="cartTotal">0</span> COP</div>
+            <button id="clearCart" class="btn btn-danger btn-sm">Vaciar carro</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulario de factura / venta -->
+      <div class="card">
+        <div class="card-header"><strong>Formulario de factura / venta</strong></div>
+        <div class="card-body">
+          <form id="invoiceForm" novalidate>
+            <div class="mb-3">
+              <label for="invoiceNumber" class="form-label">Número de factura</label>
+              <input type="text" class="form-control" id="invoiceNumber" required pattern="^[A-Za-z0-9\\-]{3,}$">
+              <div class="invalid-feedback">Ingresa un número válido (mín. 3 caracteres).</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="customerName" class="form-label">Nombre del cliente</label>
+              <input type="text" class="form-control" id="customerName" required>
+              <div class="invalid-feedback">Nombre requerido.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="customerEmail" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="customerEmail" required>
+              <div class="invalid-feedback">Introduce un correo válido.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="customerAddress" class="form-label">Dirección</label>
+              <input type="text" class="form-control" id="customerAddress" required>
+              <div class="invalid-feedback">Dirección requerida.</div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Resumen del carro</label>
+              <textarea id="invoiceItems" class="form-control" rows="4" readonly></textarea>
+            </div>
+
+            <div class="mb-3 d-flex justify-content-between">
+              <div><strong>Subtotal:</strong> <span id="invoiceSubtotal">0</span> COP</div>
+              <div><strong>IVA (19%):</strong> <span id="invoiceTax">0</span> COP</div>
+            </div>
+
+            <div class="mb-3">
+              <strong>Total final: </strong><span id="invoiceTotal">0</span> COP
+            </div>
+
+            <div class="d-flex">
+              <button type="submit" class="btn btn-primary me-2">Generar factura</button>
+              <button type="button" id="downloadInvoice" class="btn btn-outline-secondary" disabled>Descargar (TXT)</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </aside>
+  </div>
+</main>
+
+<footer class="text-center py-3 bg-light">
+  <small>© 2025 La Biblioteca Oculta — Todos los derechos reservados</small>
+</footer>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./static/js/carrito.js"></script>
+</body>
+</html>
+
+
